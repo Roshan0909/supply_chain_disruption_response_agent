@@ -1,0 +1,160 @@
+{
+  "info": {
+    "name": "Supply Chain Disruption Response Agent API (BRD v1.3)",
+    "_postman_id": "sc-disruption-agent-v1-3",
+    "description": "Complete Postman collection for testing all endpoints of the Supply Chain Disruption Response Agent, including Auth, RBAC, RAG Evidence Retrieval, LangGraph Workflow Execution, Deterministic Constraint Validation, Manager Approval Gate, and Final Reports.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. Authentication & RBAC",
+      "item": [
+        {
+          "name": "Login as Supply-Chain Manager (SCM)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"manager\",\n  \"password\": \"Password123!\"\n}"
+            },
+            "url": { "raw": "{{base_url}}/api/v1/auth/login", "host": ["{{base_url}}"], "path": ["api", "v1", "auth", "login"] }
+          }
+        },
+        {
+          "name": "Login as Business User",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"business_user\",\n  \"password\": \"Password123!\"\n}"
+            },
+            "url": { "raw": "{{base_url}}/api/v1/auth/login", "host": ["{{base_url}}"], "path": ["api", "v1", "auth", "login"] }
+          }
+        },
+        {
+          "name": "Get Current User Profile",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{jwt_token}}" }],
+            "url": { "raw": "{{base_url}}/api/v1/auth/me", "host": ["{{base_url}}"], "path": ["api", "v1", "auth", "me"] }
+          }
+        }
+      ]
+    },
+    {
+      "name": "2. Disruption Incidents",
+      "item": [
+        {
+          "name": "List All Disruptions",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{jwt_token}}" }],
+            "url": { "raw": "{{base_url}}/api/v1/disruptions", "host": ["{{base_url}}"], "path": ["api", "v1", "disruptions"] }
+          }
+        },
+        {
+          "name": "Submit New Disruption Signal",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{jwt_token}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Urgent Semiconductor Fab Stoppage\",\n  \"disruption_type\": \"supplier_outage\",\n  \"affected_item_sku\": \"MCU-9901\",\n  \"affected_supplier_name\": \"ChipCore Microelectronics\",\n  \"severity\": \"CRITICAL\",\n  \"impact_description\": \"Line halt imminent within 7 days. Need 1000 units MCU-9901.\",\n  \"required_units\": 1000,\n  \"target_delivery_days\": 7,\n  \"max_approved_budget\": 50000\n}"
+            },
+            "url": { "raw": "{{base_url}}/api/v1/disruptions", "host": ["{{base_url}}"], "path": ["api", "v1", "disruptions"] }
+          }
+        }
+      ]
+    },
+    {
+      "name": "3. RAG Knowledge Retrieval",
+      "item": [
+        {
+          "name": "Query Top-3 Grounded Evidence Chunks",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{jwt_token}}" }],
+            "url": {
+              "raw": "{{base_url}}/api/v1/rag/retrieve?query=emergency freight surcharge allocation clause&top_k=3",
+              "host": ["{{base_url}}"],
+              "path": ["api", "v1", "rag", "retrieve"],
+              "query": [
+                { "key": "query", "value": "emergency freight surcharge allocation clause" },
+                { "key": "top_k", "value": "3" }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "4. LangGraph Agent Workflow & Approval Gate",
+      "item": [
+        {
+          "name": "Trigger 8-Node Workflow Run",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{jwt_token}}" }
+            ],
+            "url": { "raw": "{{base_url}}/api/v1/disruptions/1/run", "host": ["{{base_url}}"], "path": ["api", "v1", "disruptions", "1", "run"] }
+          }
+        },
+        {
+          "name": "Get Workflow Run Status & Scenarios",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{jwt_token}}" }],
+            "url": { "raw": "{{base_url}}/api/v1/workflow-runs/1", "host": ["{{base_url}}"], "path": ["api", "v1", "workflow-runs", "1"] }
+          }
+        },
+        {
+          "name": "Manager Decision: APPROVE Plan",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{jwt_token}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"decision\": \"APPROVE\",\n  \"rationale\": \"Approved expedited air freight within budget ceiling and delivery SLA.\",\n  \"scenario_id\": 1\n}"
+            },
+            "url": { "raw": "{{base_url}}/api/v1/workflow-runs/1/decide", "host": ["{{base_url}}"], "path": ["api", "v1", "workflow-runs", "1", "decide"] }
+          }
+        }
+      ]
+    },
+    {
+      "name": "5. Reports & Analytics",
+      "item": [
+        {
+          "name": "Get Executive Analytics Summary",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{jwt_token}}" }],
+            "url": { "raw": "{{base_url}}/api/v1/analytics/summary", "host": ["{{base_url}}"], "path": ["api", "v1", "analytics", "summary"] }
+          }
+        },
+        {
+          "name": "Download Markdown Final Report",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{jwt_token}}" }],
+            "url": { "raw": "{{base_url}}/api/v1/reports/1/download", "host": ["{{base_url}}"], "path": ["api", "v1", "reports", "1", "download"] }
+          }
+        }
+      ]
+    }
+  ],
+  "variable": [
+    { "key": "base_url", "value": "http://localhost:8000" },
+    { "key": "jwt_token", "value": "" }
+  ]
+}

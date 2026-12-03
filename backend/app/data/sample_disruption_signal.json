@@ -1,0 +1,11 @@
+{
+  "title": "Regional Sub-Tier Microcontroller Delay",
+  "disruption_type": "supplier_outage",
+  "affected_item_sku": "MCU-9901",
+  "affected_supplier_name": "ChipCore Microelectronics",
+  "severity": "CRITICAL",
+  "impact_description": "Sub-tier packaging plant power outage halting MCU-9901 shipments.",
+  "required_units": 800,
+  "target_delivery_days": 6,
+  "max_approved_budget": 42000
+}

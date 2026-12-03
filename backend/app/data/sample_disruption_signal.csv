@@ -1,0 +1,2 @@
+title,disruption_type,affected_item_sku,affected_supplier_name,severity,impact_description,required_units,target_delivery_days,max_approved_budget
+Port Crane Failure - Sensor Transit Delay,logistics_delay,SENS-OPT-02,Apex Precision Power,HIGH,Port automation outage delaying LiDAR sensors by 10 days.,300,7,45000

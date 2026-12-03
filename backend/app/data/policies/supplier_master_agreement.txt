@@ -1,0 +1,17 @@
+ENTERPRISE MASTER SUPPLY AGREEMENT (MSA)
+DOCUMENT ID: MSA-2026-V1.2
+STATUS: APPROVED
+EFFECTIVE DATE: 01 JANUARY 2026
+APPROVAL AUTHORITY: GLOBAL SUPPLY CHAIN COUNCIL
+
+1. SUPPLIER OBLIGATIONS AND ALLOCATION GUARANTEES
+Under Section 4.2 of this Agreement, pre-approved primary suppliers (including ChipCore Microelectronics and Apex Precision Power) are contractually obligated to maintain buffer inventories of at least 15% above standard safety stock. In the event of force majeure or unplanned factory shutdowns exceeding five (5) consecutive calendar days, the supplier must notify the buyer within twenty-four (24) hours and authorize the buyer to procure equivalent components from secondary approved sources without contractual penalty.
+
+2. SECONDARY SOURCING AND ALLOWLIST RESTRICTIONS
+Section 7.1 explicitly mandates that emergency spot purchases and secondary replenishment orders may ONLY be issued to vendors currently maintaining active status on the Enterprise Approved Vendor List (AVL). Sourcing from non-allowlisted or provisional vendors is strictly prohibited unless emergency executive authorization is granted by the Vice President of Global Procurement. Secondary suppliers must guarantee equivalent ISO-9001 and AEC-Q100 technical certifications.
+
+3. EXPEDITED FREIGHT AND COST SHARING CLAUSES
+Pursuant to Section 9.4, in declared operational disruptions, expedited freight surcharges up to an aggregate cap of $50,000 USD per disruption incident are authorized under the Emergency Response Protocol. Any secondary replenishment scenario where combined procurement and shipping costs exceed $50,000 USD requires formal review and multi-level budget override. The primary defaulting supplier shall absorb up to 40% of expedited freight differential upon dispute resolution.
+
+4. MINIMUM ORDER QUANTITIES AND LEAD TIME COMMITMENTS
+Secondary tier-1 suppliers such as Pacific Horizon Components agree to prioritize emergency backfill orders within a guaranteed lead time of 4 to 6 business days for air freight dispatches, provided order quantities meet or exceed the contractual Minimum Order Quantity (MOQ) of 500 units. Delivery schedules exceeding 14 calendar days are considered breach of emergency response service level agreements (SLAs).

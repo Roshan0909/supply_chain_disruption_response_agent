@@ -1,0 +1,31 @@
+STANDARD OPERATING PROCEDURE: SUPPLY CHAIN DISRUPTION RESPONSE (SOP-LOG-409)
+DOCUMENT ID: SOP-LOG-409-V2.0
+STATUS: APPROVED
+EFFECTIVE DATE: 15 MARCH 2026
+APPROVAL AUTHORITY: VICE PRESIDENT OF GLOBAL LOGISTICS
+
+1. PURPOSE AND APPLICABILITY
+This Standard Operating Procedure establishes the protocol for identifying, analyzing, and responding to tier-1 and tier-2 supply disruptions affecting continuous production lines across all manufacturing plants.
+
+2. DISRUPTION TRIAGE AND SEVERITY CLASSIFICATION
+2.1 When an unplanned disruption event (such as factory fires, seismic anomalies, raw material embargoes, or canal transit closures) is confirmed, the Business User must log a Disruption Signal within four (4) hours.
+2.2 Severity Levels:
+- LOW: Stock-to-consumption ratio > 30 days; alternate supply immediate.
+- MEDIUM: Stock-to-consumption ratio 15 to 30 days; lead time < 10 days.
+- HIGH: Stock-to-consumption ratio < 14 days; production shutdown risk within two weeks.
+- CRITICAL: Available inventory < 7 days; immediate line stoppage imminent.
+
+3. RESPONSE SCENARIO GENERATION RULES
+The Response Agent must formulate at least two (2) distinct feasible operational scenarios:
+- Scenario A (Speed-Optimized): Utilizing expedited air transit or local warehouse diversion to restore stock balance in the shortest lead time, accepting premium transport costs.
+- Scenario B (Cost-Optimized): Splitting volume across multi-modal transport (air/sea combination or secondary regional suppliers) to maintain expenditure within standard operating budgets.
+
+4. MANDATORY DETERMINISTIC CONSTRAINTS
+Prior to presenting scenarios to human leadership, every scenario must pass four automated gates:
+(a) Stock Gate: Total delivered units plus warehouse buffer must satisfy required demand.
+(b) Lead Time Gate: Projected component arrival must occur on or before target line starvation date.
+(c) Budget Gate: Total scenario cost must remain within approved emergency spend ceiling ($50,000 USD default).
+(d) Allowlist Gate: All proposed vendors must be verified in the Approved Supplier Registry. Any failed check invalidates the scenario.
+
+5. HUMAN-IN-THE-LOOP (HITL) APPROVAL MANDATE
+Autonomous dispatch or automated purchase order generation is strictly forbidden. The Supply-Chain Manager must review the risk comparison matrix, inspect evidence citations from this SOP, and submit an explicit Approve, Reject, or Request Changes decision with written rationale.

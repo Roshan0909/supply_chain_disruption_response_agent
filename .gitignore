@@ -1,0 +1,27 @@
+# Environments and Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Vector store and local databases
+backend/data/chroma_db/
+backend/data/app.db
+*.sqlite
+*.sqlite3
+
+# Node / React
+node_modules/
+frontend/dist/
+frontend/build/
+
+# Secrets & Environment
+.env
+.env.local
+*.log
+.DS_Store

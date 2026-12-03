@@ -1,0 +1,19 @@
+GLOBAL PROCUREMENT & EMERGENCY FREIGHT POLICY (POL-PROC-102)
+DOCUMENT ID: POL-PROC-102-V3.1
+STATUS: APPROVED
+EFFECTIVE DATE: 10 FEBRUARY 2026
+APPROVAL AUTHORITY: HEAD OF CORPORATE COMPLIANCE & RISK
+
+1. SCOPE AND GOVERNANCE
+This policy defines financial boundaries, compliance thresholds, and transport mode selection for emergency procurement actions triggered by international supply-chain disruptions.
+
+2. EMERGENCY FREIGHT MODES AND RATE SCHEDULES
+2.1 Air Express Freight: Authorized solely for CRITICAL and HIGH severity disruptions where plant shutdown costs exceed $100,000 USD per shift. Maximum allowable air freight rate is $8.50 USD per unit.
+2.2 Sea Express & Intermodal: Standard for replenishment orders with lead time horizons greater than 10 calendar days. Base freight rate is capped at $1.80 USD per unit.
+2.3 Road Expedited: Mandatory for intra-continental warehouse transfers, capped at $2.20 USD per unit with transit windows of 2 to 4 days.
+
+3. SUPPLIER VETTING AND ETHICAL ALLOWLIST COMPLIANCE
+Procurement is restricted strictly to suppliers audited within the last 12 months with a compliance score equal to or exceeding 4.0 out of 5.0. Sourcing from unverified third-party brokers (such as Global Spot Brokerage LLC) violates anti-counterfeit protocols and is categorically banned under Section 8.2 of Corporate Compliance standards.
+
+4. EVIDENCE RETRIEVAL AND CITATION AUDITABILITY
+Every proposed disruption mitigation plan presented to management must be grounded directly in approved policy documents. If relevant contractual provisions or SOP directives cannot be established for a specific operational parameter, the system must declare "Not Evidenced / Insufficient Evidence" and escalate the file to a joint manual review by the Supply-Chain Manager and the designated Domain Expert.
